@@ -1,2 +1,2 @@
 # PhysioSignal-Risk-Prediction
-Deep learning for cardiovascular risk prediction using ECG and PPG signals.
+Deep learning for cardiovascular and cerebrovascular risk prediction using ECG and pulse wave signals.
