@@ -44,7 +44,7 @@ class CNN_LSTM_WithAttention(nn.Module):
 
         # LSTM层
         self.lstm = nn.LSTM(input_size=128, hidden_size=256, num_layers=1,
-                           batch_first=True, bidirectional=False, dropout=0.0)
+                           batch_first=True, bidirectional=False, dropout=0.3)
 
         # 时序注意力机制
         self.temporal_attention = TemporalAttention(256)  # 
