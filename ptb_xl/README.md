@@ -11,6 +11,13 @@ Classification Tasks
 
 The multiclass implementation assigns a single label based on the dominant SCP diagnostic statement.
 
+### Dataset
+- Dataset: PTB-XL
+- Version: 1.0.1
+- Source: [PhysioNet PTB-XL v1.0.1](https://physionet.org/content/ptb-xl/1.0.1/)
+
+The dataset is publicly available on PhysioNet. Users should download the dataset separately.
+
 Data Processing
 
 * Sampling frequency: 500 Hz
